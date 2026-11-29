@@ -1,11 +1,11 @@
 {
   "app":{
     "version": "1.0.0",
-    "name": "trading_bot"
+    "name": "crypto_sync"
   },
   "logger":{
     "log_level": "debug",
-    "rollbar_env": "trading_bot"
+    "rollbar_env": "crypto_sync"
   },
   "postgres":{
     "pool_max": 2

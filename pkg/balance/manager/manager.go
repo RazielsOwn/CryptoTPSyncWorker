@@ -2,12 +2,12 @@ package manager
 
 import (
 	"context"
+	"crypto-sync-worker/config"
+	balance "crypto-sync-worker/pkg/balance/worker"
+	"crypto-sync-worker/pkg/logger"
 	"errors"
 	"fmt"
 	"sync"
-	"trading_bot/config"
-	balance "trading_bot/pkg/balance/worker"
-	"trading_bot/pkg/logger"
 )
 
 type BalanceManager struct {

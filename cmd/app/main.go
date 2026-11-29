@@ -5,8 +5,8 @@ import (
 
 	"github.com/joho/godotenv"
 
-	"trading_bot/config"
-	"trading_bot/internal/app"
+	"crypto-sync-worker/config"
+	"crypto-sync-worker/internal/app"
 )
 
 func init() {

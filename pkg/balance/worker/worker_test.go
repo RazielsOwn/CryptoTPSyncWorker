@@ -2,10 +2,10 @@ package worker
 
 import (
 	"context"
+	"crypto-sync-worker/config"
+	"crypto-sync-worker/mocks"
 	"sync"
 	"testing"
-	"trading_bot/config"
-	"trading_bot/mocks"
 
 	"github.com/shopspring/decimal"
 	"github.com/stretchr/testify/mock"

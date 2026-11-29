@@ -8,10 +8,10 @@ import (
 	"sync"
 	"syscall"
 
-	"trading_bot/config"
-	balanceManager "trading_bot/pkg/balance/manager"
-	"trading_bot/pkg/logger"
-	tradingManager "trading_bot/pkg/trading/manager"
+	"crypto-sync-worker/config"
+	balanceManager "crypto-sync-worker/pkg/balance/manager"
+	"crypto-sync-worker/pkg/logger"
+	tradingManager "crypto-sync-worker/pkg/trading/manager"
 
 	"github.com/shopspring/decimal"
 )

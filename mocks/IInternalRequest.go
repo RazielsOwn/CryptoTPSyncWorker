@@ -4,7 +4,7 @@ package mocks
 
 import (
 	context "context"
-	entity "trading_bot/internal/entity"
+	entity "crypto-sync-worker/internal/entity"
 
 	decimal "github.com/shopspring/decimal"
 

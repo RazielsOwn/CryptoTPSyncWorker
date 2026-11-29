@@ -2,8 +2,8 @@ package common
 
 import (
 	"context"
+	"crypto-sync-worker/internal/entity"
 	"net/url"
-	"trading_bot/internal/entity"
 
 	"github.com/gofrs/uuid"
 	"github.com/shopspring/decimal"

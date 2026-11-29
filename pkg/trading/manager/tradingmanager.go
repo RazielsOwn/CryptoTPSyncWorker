@@ -2,13 +2,13 @@ package manager
 
 import (
 	"context"
+	"crypto-sync-worker/config"
+	"crypto-sync-worker/pkg/logger"
 	"errors"
 	"fmt"
 	"sync"
-	"trading_bot/config"
-	"trading_bot/pkg/logger"
 
-	trading "trading_bot/pkg/trading/worker"
+	trading "crypto-sync-worker/pkg/trading/worker"
 )
 
 type TradingManager struct {

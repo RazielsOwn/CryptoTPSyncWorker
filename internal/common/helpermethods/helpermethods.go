@@ -3,12 +3,12 @@ package helpermethods
 import (
 	"bytes"
 	"context"
+	"crypto-sync-worker/pkg/logger"
 	"crypto/hmac"
 	"crypto/sha512"
 	"io"
 	"net/http"
 	"net/url"
-	"trading_bot/pkg/logger"
 )
 
 type HelperMethods struct {

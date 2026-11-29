@@ -2,16 +2,16 @@ package poloniex
 
 import (
 	"context"
+	"crypto-sync-worker/config"
+	"crypto-sync-worker/internal/common"
+	"crypto-sync-worker/internal/entity"
+	"crypto-sync-worker/pkg/logger"
 	"encoding/json"
 	"fmt"
 	"net/url"
 	"strconv"
 	"strings"
 	"time"
-	"trading_bot/config"
-	"trading_bot/internal/common"
-	"trading_bot/internal/entity"
-	"trading_bot/pkg/logger"
 
 	"github.com/shopspring/decimal"
 )

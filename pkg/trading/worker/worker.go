@@ -2,17 +2,17 @@ package worker
 
 import (
 	"context"
+	"crypto-sync-worker/config"
+	"crypto-sync-worker/internal/common"
+	"crypto-sync-worker/internal/common/helpermethods"
+	"crypto-sync-worker/internal/entity"
+	"crypto-sync-worker/pkg/logger"
 	"strings"
 	"sync"
 	"time"
-	"trading_bot/config"
-	"trading_bot/internal/common"
-	"trading_bot/internal/common/helpermethods"
-	"trading_bot/internal/entity"
-	"trading_bot/pkg/logger"
 
-	jetcryptoReq "trading_bot/internal/common/requests/jetcrypto"
-	tradingsystemReq "trading_bot/internal/common/requests/poloniex"
+	jetcryptoReq "crypto-sync-worker/internal/common/requests/jetcrypto"
+	tradingsystemReq "crypto-sync-worker/internal/common/requests/poloniex"
 
 	"github.com/gofrs/uuid"
 	"github.com/shopspring/decimal"
